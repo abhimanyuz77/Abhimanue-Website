@@ -114,7 +114,7 @@
   }
 
   /*--------------------------------------------------------------
-    Assessment Popup — shows 3s after the visitor starts scrolling.
+    Assessment Popup — shows 25s after the visitor starts scrolling.
     If the demo video is playing at that moment, the popup waits
     until the video ends (or is paused) before appearing.
   --------------------------------------------------------------*/
@@ -198,7 +198,7 @@
       if (armed || shown) return;
       if (window.scrollY > 400) {
         armed = true;
-        setTimeout(openPopup, 3000);
+        setTimeout(openPopup, 25000);
       }
     }
 
